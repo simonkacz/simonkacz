@@ -27,7 +27,7 @@
 I'm an **Information Systems Engineering** student at **UTN FRBA** (Buenos Aires, Argentina 🇦🇷) and an aspiring **Full Stack Developer** actively looking for my first professional IT role.
 
 - 🔭 **Currently building:** RESTful APIs and backend services with **Java & Spring Boot**, applying Object-Oriented Design (OOP) and clean architecture principles.
-- 🌱 **Currently learning:** Cloud & DevOps fundamentals, containerization, and scalable backend patterns.
+- 🌱 **Currently learning:** Backend fundamentals, containerization, and scalable backend patterns.
 - ⚡ **Beyond coursework:** I enjoy solving algorithmic challenges, building hands-on side projects, and exploring new tools across the software ecosystem.
 - 🤝 **Open to:** Junior / Trainee Backend or Full Stack opportunities where I can contribute, learn from a team, and grow as a developer.
 
