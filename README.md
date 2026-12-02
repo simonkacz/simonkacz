@@ -4,57 +4,60 @@
 
 ###
 
-<div data-importer="socials" align="center">
-  <a href="https://www.linkedin.com/in/simon-kaczmarczyk-6214533b2/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-  <a href="mailto:simonkaczmarczyk03@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
-  </a>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Simon+Kaczmarczyk+%F0%9F%91%8B;Information+Systems+Engineering+Student;Backend+%26+Full+Stack+Developer" alt="Typing SVG" />
 </div>
 
-###
+<p align="center">
+  <a href="mailto:simonkaczmarczyk03@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://linkedin.com/in/TU-USUARIO-LINKEDIN" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/simonkacz" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
-<h1 data-importer="text" align="center">hey there 👋</h1>
+---
 
-###
+### 👨‍💻 About Me
 
-<h3 data-importer="text" align="left">👩‍💻  About Me</h3>
+I'm an **Information Systems Engineering** student at **UTN FRBA** (Buenos Aires, Argentina 🇦🇷) and an aspiring **Full Stack Developer** actively looking for my first professional IT role.
 
-###
+- 🔭 **Currently building:** RESTful APIs and backend services with **Java & Spring Boot**, applying Object-Oriented Design (OOP) and clean architecture principles.
+- 🌱 **Currently learning:** Cloud & DevOps fundamentals, containerization, and scalable backend patterns.
+- ⚡ **Beyond coursework:** I enjoy solving algorithmic challenges, building hands-on side projects, and exploring new tools across the software ecosystem.
+- 🤝 **Open to:** Junior / Trainee Backend or Full Stack opportunities where I can contribute, learn from a team, and grow as a developer.
 
-<p data-importer="text" align="left">I'm Simon Kaczmarczyk from Argentina<br><br>- 🔭 I’m an Information Systems Engineering student & aspiring Full Stack Developer looking for my first professional role.<br>- 📚 I'm currently learning Backend Development with Java, Object-Oriented Design (OOP), and exploring Cloud & DevOps fundamentals.<br>- ⚡ In my free time I explore new technologies, solve coding challenges, build hands-on side projects, and stay curious about the IT world.</p>
+---
 
-###
+### 🛠 Tech Stack & Tools
 
-<h3 data-importer="text" align="left">🛠 Language and tools</h3>
+#### **Languages**
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
 
-###
+#### **Frameworks & Libraries**
+![Spring](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-<div data-importer="techs" align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ssh/ssh-original.svg" height="40" alt="ssh logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" alt="spring logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/notion/notion-original.svg" height="40" alt="notion logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jetbrains/jetbrains-original.svg" height="40" alt="jetbrains logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" height="40" alt="intellij logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="40" alt="bash logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-line-wordmark.svg" height="40" alt="amazonwebservices logo"  />
+#### **Cloud, DevOps & Workflow**
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-web-services&logoColor=white)
+![SSH](https://img.shields.io/badge/SSH-4D4D4D?style=for-the-badge&logo=linux&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white)
+![JetBrains](https://img.shields.io/badge/JetBrains-000000?style=for-the-badge&logo=jetbrains&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
+
+---
+
+### 📊 GitHub Activity
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=simonkacz&show_icons=true&theme=tokyonight&hide_border=true" alt="Simon's GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=simonkacz&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
-
-###
