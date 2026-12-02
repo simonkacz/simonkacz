@@ -19,7 +19,14 @@
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
-
+<p align="center">
+  <a href="README.md">
+    <img src="https://img.shields.io/badge/Language-English_%F0%9F%87%BA%F0%9F%87%B8-1E293B?style=flat-square" alt="English" />
+  </a>
+  <a href="README.es.md">
+    <img src="https://img.shields.io/badge/Idioma-Espa%C3%B1ol_%F0%9F%87%A6%F0%9F%87%B7-38BDF8?style=flat-square" alt="Español" />
+  </a>
+</p>
 ---
 
 ### 👨‍💻 About Me
