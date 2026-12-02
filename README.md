@@ -27,7 +27,7 @@
     <img src="https://img.shields.io/badge/Idioma-Espa%C3%B1ol_%F0%9F%87%A6%F0%9F%87%B7-38BDF8?style=flat-square" alt="Español" />
   </a>
 </p>
----
+
 
 ### 👨‍💻 About Me
 
